@@ -101,7 +101,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .tarjetas figure { margin: 0; }
 .tarjetas figure[hidden] { display: none; }
 .tarjetas .etiqueta { display: block; margin-bottom: .6rem; color: var(--olivo); }
-.tarjetas img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 4px; background: var(--fondo-2); }
+.tarjetas img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 30%; border-radius: 4px; background: var(--fondo-2); }
 .tarjetas figcaption { padding-top: 1rem; }
 .tarjetas strong { display: block; font-size: 1.05rem; line-height: 1.3; }
 .tarjetas span.cargo { display: block; margin-top: .3rem; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--suave); }
