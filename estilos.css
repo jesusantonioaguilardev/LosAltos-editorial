@@ -46,6 +46,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .encabezado { position: fixed; inset: 0 0 auto; z-index: 40; transition: background .3s, box-shadow .3s; }
 .encabezado.solido { background: rgba(248, 245, 237, .94); backdrop-filter: blur(10px); box-shadow: 0 1px 0 var(--linea); }
 .encabezado .contenedor { display: flex; align-items: center; gap: 2rem; height: 5rem; }
+.logo { flex: none; }
 .logo img { height: 2.1rem; width: auto; }
 .menu { display: flex; align-items: center; gap: 2rem; margin-left: auto; }
 .menu > a { font-size: .74rem; letter-spacing: .16em; text-transform: uppercase; text-decoration: none; }
@@ -80,6 +81,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .lista-numerada .num { font-size: .8rem; color: var(--suave); }
 .lista-numerada h3 { font-size: 1.15rem; font-weight: 700; text-transform: uppercase; letter-spacing: .02em; }
 .lista-numerada p { margin: 0; color: var(--suave); }
+.lista-numerada div p + p, .lista-numerada div .puntos { margin-top: .8rem; }
 
 /* Qué atendemos */
 .atendemos .encabezado-seccion { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: end; margin-bottom: 3.5rem; }
@@ -88,6 +90,47 @@ ul { margin: 0; padding: 0; list-style: none; }
 .columnas h3 { font-size: .78rem; letter-spacing: .16em; text-transform: uppercase; color: var(--olivo); padding-bottom: .9rem; border-bottom: 1px solid var(--linea); margin-bottom: .6rem; }
 .columnas li { padding: .5rem 0; border-bottom: 1px solid var(--linea); }
 .nota { margin-top: 2.5rem; font-size: .9rem; color: var(--suave); }
+
+/* Viñetas */
+.puntos li { position: relative; padding-left: 1.2rem; margin: .5rem 0; color: var(--suave); }
+.puntos li::before { content: ""; position: absolute; left: 0; top: .7em; width: .4rem; height: .4rem; border-radius: 50%; background: var(--olivo); }
+.puntos strong { color: var(--texto); }
+
+/* Tratamiento residencial: etapas desplegables */
+.residencial .encabezado-seccion { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: clamp(2rem, 5vw, 5rem); margin-bottom: clamp(3rem, 6vw, 4.5rem); }
+.residencial .encabezado-seccion p { color: var(--suave); }
+.nota-etapas { font-size: .92rem; border-left: 2px solid var(--olivo); padding-left: 1rem; }
+.etapa { border-top: 1px solid var(--linea); }
+.etapa:last-child { border-bottom: 1px solid var(--linea); }
+.etapa summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 4rem 1fr auto; gap: 1.5rem; align-items: baseline; padding: 1.6rem 0; }
+.etapa summary::-webkit-details-marker { display: none; }
+.etapa summary::after { content: "+"; font-size: 1.6rem; line-height: 1; color: var(--olivo); transition: transform .25s; }
+.etapa[open] summary::after { transform: rotate(45deg); }
+.etapa .num { font-size: .8rem; color: var(--suave); }
+.etapa-titulo { font-size: 1.15rem; font-weight: 700; text-transform: uppercase; letter-spacing: .02em; }
+.etapa summary:hover .etapa-titulo { color: var(--olivo); }
+.etapa-cuerpo { padding: 0 0 1.8rem 5.5rem; max-width: 52rem; color: var(--suave); }
+
+/* Centro Médico Avanzado */
+.centro { background: var(--fondo-2); }
+.centro-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 5rem); align-items: center; }
+.centro .titular { font-size: clamp(2.4rem, 5.5vw, 4.6rem); }
+.subtitulo-centro { margin: 1rem 0 1.6rem; font-size: .78rem; letter-spacing: .16em; text-transform: uppercase; color: var(--olivo); }
+.centro-grid p { color: var(--suave); }
+.direccion-centro { margin-top: 1.6rem; font-size: .95rem; }
+.direccion-centro a { color: var(--olivo-oscuro); font-weight: 700; text-decoration: none; }
+.centro-fotos { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+.centro-fotos img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; }
+.centro-fotos img:first-child { grid-column: 1 / -1; aspect-ratio: 16 / 9; }
+
+/* Folleto descargable */
+.folleto { background: var(--fondo-2); }
+.folleto-grid { display: grid; grid-template-columns: minmax(0, 18rem) minmax(0, 1fr); gap: clamp(2rem, 6vw, 6rem); align-items: center; }
+.folleto-portada img { width: 100%; height: auto; border-radius: 6px; box-shadow: 0 24px 50px -24px rgba(38, 43, 18, .5); transform: rotate(-2deg); transition: transform .3s; }
+.folleto-portada:hover img { transform: rotate(0); }
+.folleto .titular { font-size: clamp(2.4rem, 5.5vw, 4.6rem); margin-bottom: 1.5rem; }
+.folleto p { color: var(--suave); max-width: 36rem; font-size: 1.05rem; }
+.folleto-datos { font-size: .78rem !important; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 1.8rem; }
 
 /* Equipo con filtros */
 .equipo .titular { margin-bottom: 2.2rem; }
@@ -109,7 +152,9 @@ ul { margin: 0; padding: 0; list-style: none; }
 /* Filosofía */
 .filosofia { text-align: center; padding-bottom: 0; }
 .filosofia .texto { max-width: 46rem; margin: 2rem auto 0; font-size: 1.1rem; }
-.filosofia .mision { margin: 2.5rem auto 0; max-width: 40rem; font-size: clamp(1.3rem, 2.4vw, 1.8rem); line-height: 1.35; color: var(--olivo-oscuro); }
+.filosofia .texto + .texto { margin-top: 1rem; }
+.filosofia .mision { margin: 3rem auto 0; max-width: 44rem; }
+.filosofia .mision p { margin: .8rem 0 0; font-size: clamp(1.2rem, 2.2vw, 1.6rem); line-height: 1.4; color: var(--olivo-oscuro); }
 .fotos { display: grid; grid-template-columns: 1.1fr 1.6fr 1.1fr; gap: 1rem; margin-top: clamp(3rem, 6vw, 5rem); }
 .fotos img { width: 100%; height: clamp(14rem, 30vw, 26rem); object-fit: cover; border-radius: 6px; }
 .valores { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.5rem; text-align: left; margin-top: clamp(3rem, 6vw, 5rem); }
@@ -177,7 +222,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 
 /* Responsivo */
-@media (max-width: 1100px) {
+@media (max-width: 1240px) {
   .boton-menu { display: block; }
   .menu {
     display: none; position: fixed; top: 5rem; left: 0; right: 0; bottom: 0; flex-direction: column; align-items: flex-start;
@@ -199,7 +244,10 @@ ul { margin: 0; padding: 0; list-style: none; }
   .titular { overflow-wrap: anywhere; }
   .lista-numerada li { grid-template-columns: 2.6rem 1fr; }
   .lista-numerada p { grid-column: 2; }
-  .atendemos .encabezado-seccion, .instalaciones .encabezado-seccion, .contacto .rejilla { grid-template-columns: 1fr; }
+  .atendemos .encabezado-seccion, .instalaciones .encabezado-seccion, .contacto .rejilla, .residencial .encabezado-seccion, .centro-grid, .folleto-grid { grid-template-columns: minmax(0, 1fr); }
+  .etapa summary { grid-template-columns: 2.6rem 1fr auto; gap: 1rem; }
+  .etapa-cuerpo { padding-left: 0; }
+  .folleto-portada { max-width: 14rem; }
   .columnas { grid-template-columns: 1fr; }
   .tarjetas { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 1rem; }
   .fotos { grid-template-columns: 1fr 1fr; }
@@ -211,3 +259,13 @@ ul { margin: 0; padding: 0; list-style: none; }
   .amenidades { grid-template-columns: 1fr; }
   .valores { grid-template-columns: 1fr; }
 }
+
+/* Títulos largos que se ajustan al ancho de su columna */
+.col-titulo, .centro-grid > div:first-child, .folleto-grid > div:last-child { container-type: inline-size; min-width: 0; }
+.col-titulo .titular { font-size: clamp(2.2rem, 13cqw, 6rem); }
+.centro .titular, .folleto .titular { font-size: clamp(2.2rem, 11cqw, 4.6rem); }
+
+/* Menú: sin cortes de línea */
+.menu > a { white-space: nowrap; }
+.menu .boton { white-space: nowrap; }
+@media (min-width: 1241px) and (max-width: 1500px) { .menu { gap: 1.25rem; } .menu > a { letter-spacing: .1em; } .encabezado .contenedor { gap: 1.25rem; } }

@@ -26,7 +26,7 @@
     etiquetaMenu();
   });
   menu.addEventListener('click', function (e) { if (e.target.closest('a')) cerrarMenu(); });
-  window.addEventListener('resize', function () { if (window.innerWidth > 1100) cerrarMenu(); });
+  window.addEventListener('resize', function () { if (window.innerWidth > 1240) cerrarMenu(); });
   document.addEventListener('la:idioma', etiquetaMenu);
 
   /* Reloj de Hermosillo */
