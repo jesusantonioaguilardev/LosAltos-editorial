@@ -76,8 +76,8 @@ ul { margin: 0; padding: 0; list-style: none; }
 /* Servicios: lista numerada */
 .servicios { background: var(--fondo-2); }
 .servicios .titular { max-width: 10ch; margin-bottom: clamp(3rem, 6vw, 5rem); }
-.lista-numerada li { display: grid; grid-template-columns: 4rem minmax(0, 1fr) minmax(0, 1.2fr); gap: 1.5rem; padding: 1.7rem 0; border-top: 1px solid var(--linea); align-items: baseline; }
-.lista-numerada li:last-child { border-bottom: 1px solid var(--linea); }
+.lista-numerada > li { display: grid; grid-template-columns: 4rem minmax(0, 1fr) minmax(0, 1.2fr); gap: 1.5rem; padding: 1.7rem 0; border-top: 1px solid var(--linea); align-items: baseline; }
+.lista-numerada > li:last-child { border-bottom: 1px solid var(--linea); }
 .lista-numerada .num { font-size: .8rem; color: var(--suave); }
 .lista-numerada h3 { font-size: 1.15rem; font-weight: 700; text-transform: uppercase; letter-spacing: .02em; }
 .lista-numerada p { margin: 0; color: var(--suave); }
@@ -123,14 +123,25 @@ ul { margin: 0; padding: 0; list-style: none; }
 .centro-fotos img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; }
 .centro-fotos img:first-child { grid-column: 1 / -1; aspect-ratio: 16 / 9; }
 
-/* Folleto descargable */
+/* Folletos descargables */
 .folleto { background: var(--fondo-2); }
-.folleto-grid { display: grid; grid-template-columns: minmax(0, 18rem) minmax(0, 1fr); gap: clamp(2rem, 6vw, 6rem); align-items: center; }
-.folleto-portada img { width: 100%; height: auto; border-radius: 6px; box-shadow: 0 24px 50px -24px rgba(38, 43, 18, .5); transform: rotate(-2deg); transition: transform .3s; }
-.folleto-portada:hover img { transform: rotate(0); }
-.folleto .titular { font-size: clamp(2.4rem, 5.5vw, 4.6rem); margin-bottom: 1.5rem; }
-.folleto p { color: var(--suave); max-width: 36rem; font-size: 1.05rem; }
-.folleto-datos { font-size: .78rem !important; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 1.8rem; }
+.encabezado-folletos { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem; align-items: end; margin-bottom: clamp(2.5rem, 5vw, 4rem); container-type: inline-size; }
+.folleto .titular { font-size: clamp(2.2rem, 5.6vw, 4.6rem); }
+.encabezado-folletos p { color: var(--suave); margin: 0; }
+.folletos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
+.folleto-card { display: grid; grid-template-columns: minmax(0, 10rem) minmax(0, 1fr); gap: 1.8rem; align-items: center; background: var(--blanco); border: 1px solid var(--linea); border-radius: 10px; padding: 1.6rem; }
+.folleto-card h3 { font-size: 1.2rem; text-transform: uppercase; letter-spacing: .02em; margin-bottom: .6rem; }
+.folleto-card p { color: var(--suave); font-size: 1rem; }
+.folleto-portada img { width: 100%; height: auto; border-radius: 6px; box-shadow: 0 18px 36px -20px rgba(38, 43, 18, .55); transition: transform .3s; }
+.folleto-portada:hover img { transform: translateY(-4px); }
+.folleto-datos { font-size: .74rem !important; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 1.2rem; }
+.folleto-card .boton { padding: .85rem 1.1rem; }
+
+/* Fotos de servicios y enlaces */
+.serv-cabeza { display: grid; gap: 1rem; align-content: start; }
+.serv-foto { width: 100%; max-width: 22rem; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 6px; }
+.enlace-folleto, .mapa-enlace a { color: var(--olivo-oscuro); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.mapa-enlace { margin-top: .8rem; font-size: .95rem; }
 
 /* Equipo con filtros */
 .equipo .titular { margin-bottom: 2.2rem; }
@@ -242,12 +253,13 @@ ul { margin: 0; padding: 0; list-style: none; }
   .portada .arbol { order: -1; justify-content: flex-start; }
   .portada .arbol img { max-width: 7rem; }
   .titular { overflow-wrap: anywhere; }
-  .lista-numerada li { grid-template-columns: 2.6rem 1fr; }
+  .lista-numerada > li { grid-template-columns: 2.6rem 1fr; }
   .lista-numerada p { grid-column: 2; }
-  .atendemos .encabezado-seccion, .instalaciones .encabezado-seccion, .contacto .rejilla, .residencial .encabezado-seccion, .centro-grid, .folleto-grid { grid-template-columns: minmax(0, 1fr); }
+  .lista-numerada > li > div:not(.serv-cabeza) { grid-column: 2; }
+  .atendemos .encabezado-seccion, .instalaciones .encabezado-seccion, .contacto .rejilla, .residencial .encabezado-seccion, .centro-grid, .encabezado-folletos, .folletos { grid-template-columns: minmax(0, 1fr); }
+  .folleto-card { grid-template-columns: minmax(0, 7rem) minmax(0, 1fr); gap: 1.2rem; padding: 1.2rem; }
   .etapa summary { grid-template-columns: 2.6rem 1fr auto; gap: 1rem; }
   .etapa-cuerpo { padding-left: 0; }
-  .folleto-portada { max-width: 14rem; }
   .columnas { grid-template-columns: 1fr; }
   .tarjetas { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 1rem; }
   .fotos { grid-template-columns: 1fr 1fr; }
@@ -261,11 +273,11 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 
 /* Títulos largos que se ajustan al ancho de su columna */
-.col-titulo, .centro-grid > div:first-child, .folleto-grid > div:last-child { container-type: inline-size; min-width: 0; }
+.col-titulo, .centro-grid > div:first-child { container-type: inline-size; min-width: 0; }
 .col-titulo .titular { font-size: clamp(2.2rem, 13cqw, 6rem); }
-.centro .titular, .folleto .titular { font-size: clamp(2.2rem, 11cqw, 4.6rem); }
+.centro .titular { font-size: clamp(2.2rem, 11cqw, 4.6rem); }
 
 /* Menú: sin cortes de línea */
 .menu > a { white-space: nowrap; }
 .menu .boton { white-space: nowrap; }
-@media (min-width: 1241px) and (max-width: 1500px) { .menu { gap: 1.25rem; } .menu > a { letter-spacing: .1em; } .encabezado .contenedor { gap: 1.25rem; } }
+@media (min-width: 1241px) and (max-width: 1700px) { .menu { gap: 1.1rem; } .menu > a { letter-spacing: .08em; font-size: .68rem; } .menu .boton { padding: .7rem .9rem; letter-spacing: .1em; } .encabezado .contenedor { gap: 1.2rem; } }
