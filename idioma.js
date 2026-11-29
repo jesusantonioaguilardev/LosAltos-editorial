@@ -1,6 +1,11 @@
 /* Los Altos — versión en inglés.
  * LA_EN: texto en español -> texto en inglés. Para corregir una traducción, edita el valor en inglés. */
 window.LA_EN = {
+ "Atención especializada para ti y tu familia": "Specialized care for you and your family",
+ "En Clínica Los Altos ofrecemos tratamiento residencial y atención ambulatoria en salud mental y adicciones en Hermosillo, Sonora. Nuestro equipo de medicina, psicología y psiquiatría te orienta para definir el primer paso y coordina un plan de atención según tus necesidades.": "At Clínica Los Altos we offer residential treatment and outpatient care for mental health and addictions in Hermosillo, Sonora. Our medical, psychology and psychiatry team helps you define the first step and coordinates a care plan based on your needs.",
+ "Solicitar orientación para internamiento": "Request guidance for admission",
+ "Agendar consulta": "Book a consultation",
+ "Urgencias 24/7 · Llama al": "Emergencies 24/7 · Call",
  "Tratamiento residencial para adicciones y salud mental en Hermosillo | Los Altos": "Residential addiction and mental health treatment in Hermosillo | Los Altos",
  "Programa residencial intensivo con psiquiatría, psicología y medicina: estabilización, terapia cognitivo-conductual y DBT, trabajo con la familia y plan de egreso. Mesa del Seri, Hermosillo.": "Intensive residential program with psychiatry, psychology and medicine: stabilization, cognitive behavioral therapy and DBT, family work and a discharge plan. Mesa del Seri, Hermosillo.",
  "Centro Médico Avanzado en Hermosillo: psiquiatría y psicología | Los Altos": "Advanced Medical Center in Hermosillo: psychiatry and psychology | Los Altos",

@@ -15,7 +15,7 @@ import re
 from datetime import date
 from pathlib import Path
 
-SITIO = "https://jesusantonioaguilardev.github.io/LosAltos-editorial/"
+SITIO = "https://saludlosaltos.com/"
 NOMBRE = "Clínica Los Altos"
 RAIZ = Path(__file__).resolve().parent
 INDEX = RAIZ / "index.html"
