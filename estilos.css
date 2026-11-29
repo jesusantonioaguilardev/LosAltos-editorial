@@ -293,3 +293,4 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 /* Sin numeración en servicios ni etapas */
 .num { display: none; }
+.admisiones { color: var(--olivo) !important; }

@@ -36,7 +36,6 @@ window.LA_EN = {
  "Primera clínica hospitalaria privada de Sonora dedicada a la salud mental y las adicciones. Más de 20 años de experiencia acompañando a pacientes y familias.": "The first private hospital clinic in Sonora dedicated to mental health and addictions. More than 20 years of experience supporting patients and families.",
  "Agenda una cita": "Book an appointment",
  "Hermosillo ·": "Hermosillo ·",
- "Internamientos y urgencias 24/7:": "Admissions and emergencies 24/7:",
  "¿Cómo podemos ayudarte?": "How can we help you?",
  "Tratamiento residencial intensivo": "Intensive residential treatment",
  "Habitación de la clínica": "Clinic bedroom",
@@ -216,7 +215,7 @@ window.LA_EN = {
  "Estamos contigo": "We are with you",
  "Urgencias 24/7": "Emergencies 24/7",
  "Agendar cita para consulta": "Book a consultation",
- "Internamientos y urgencias 24/7": "Admissions and emergencies 24/7",
+ "Admisiones Urgentes 24/7": "Urgent Admissions 24/7",
  "Correo": "Email",
  "Redes": "Social media",
  "Clínica": "Clinic",
@@ -228,7 +227,7 @@ window.LA_EN = {
  "Abrir en Google Maps": "Open in Google Maps",
  "Redes sociales": "Social media",
  "Escríbenos por WhatsApp": "Message us on WhatsApp",
- "Internamientos y urgencias": "Admissions and emergencies"
+ "Admisiones Urgentes": "Urgent Admissions"
 };
 
 /* Cambio de idioma: guarda el texto original de cada nodo y lo sustituye por su traducción.

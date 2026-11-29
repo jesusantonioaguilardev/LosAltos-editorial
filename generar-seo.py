@@ -79,7 +79,7 @@ ORGANIZACION = {
             "@type": "MedicalClinic",
             "@id": SITIO + "#clinica",
             "name": "Clínica Los Altos",
-            "description": "Clínica residencial de salud mental y adicciones. Internamientos y urgencias 24/7.",
+            "description": "Clínica residencial de salud mental y adicciones. Admisiones urgentes 24/7.",
             "url": SITIO,
             "image": SITIO + "img/og-inicio.jpg",
             "telephone": "+52 662 138 7801",
