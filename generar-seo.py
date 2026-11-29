@@ -24,14 +24,14 @@ PAGINAS = [
     {
         "ruta": "",
         "titulo": "Los Altos | Clínica de salud mental y adicciones en Hermosillo",
-        "descripcion": "Primera clínica hospitalaria privada de Sonora dedicada a la salud mental y adicciones. Psiquiatría, rehabilitación residencial, neuropsicología y atención 24/7.",
+        "descripcion": "Primera clínica hospitalaria privada de Sonora en salud mental y adicciones. Psiquiatría, rehabilitación residencial, neuropsicología y atención 24/7.",
         "foto": "fachada.webp",
         "og": "og-inicio.jpg",
     },
     {
         "ruta": "residencial/",
         "titulo": "Tratamiento residencial para adicciones y salud mental en Hermosillo | Los Altos",
-        "descripcion": "Programa residencial intensivo con psiquiatría, psicología y medicina: estabilización, terapia cognitivo-conductual y DBT, trabajo con la familia y plan de egreso. Mesa del Seri, Hermosillo.",
+        "descripcion": "Programa residencial intensivo en Hermosillo con psiquiatría, psicología y medicina: estabilización, terapia cognitivo-conductual, DBT y trabajo familiar.",
         "foto": "habitacion.webp",
         "og": "og-residencial.jpg",
         "secciones": ["residencial", "contacto"],
@@ -40,7 +40,7 @@ PAGINAS = [
     {
         "ruta": "centro-medico/",
         "titulo": "Centro Médico Avanzado en Hermosillo: psiquiatría y psicología | Los Altos",
-        "descripcion": "Tratamientos ambulatorios con más de 12 especialistas: psicología, psiquiatría, nutrición, fisioterapia y neuroestimulación. Calle Gral. José María Yáñez 21, San Benito, Hermosillo.",
+        "descripcion": "Tratamiento ambulatorio con más de 12 especialistas: psicología, psiquiatría, nutrición, fisioterapia y neuroestimulación. San Benito, Hermosillo.",
         "foto": "yanez-fachada.webp",
         "og": "og-centro-medico.jpg",
         "secciones": ["centro-medico", "contacto"],
@@ -49,7 +49,7 @@ PAGINAS = [
     {
         "ruta": "emt/",
         "titulo": "Estimulación magnética transcraneal (EMT / TMS) en Hermosillo | Los Altos",
-        "descripcion": "Tratamiento ambulatorio y no invasivo de estimulación magnética transcraneal en el Centro Médico Avanzado de Clínica Los Altos, Hermosillo. Valoración previa y folleto descargable.",
+        "descripcion": "Estimulación magnética transcraneal (EMT): tratamiento ambulatorio y no invasivo en el Centro Médico Avanzado de Clínica Los Altos, Hermosillo.",
         "foto": "serv-emt.webp",
         "og": "og-emt.jpg",
         "secciones": ["emt", "contacto"],
