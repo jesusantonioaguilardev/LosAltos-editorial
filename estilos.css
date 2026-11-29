@@ -69,7 +69,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .portada .arbol { display: flex; justify-content: center; }
 .portada .arbol img { width: 100%; max-width: 26rem; height: auto; }
 .portada .pie-portada { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; padding-bottom: 1.6rem; padding-right: 4.5rem; }
-.urgencias { font-size: .85rem; }
+.urgencias { font-size: 1.7rem; font-weight: 700; line-height: 1.3; }
 .urgencias a { color: var(--olivo-oscuro); font-weight: 700; text-decoration: none; }
 
 /* Servicios: lista numerada */
