@@ -77,7 +77,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .servicios { background: var(--fondo-2); }
 .servicios .titular { max-width: 10ch; margin-bottom: clamp(3rem, 6vw, 5rem); }
 .lista-numerada { list-style: none; margin: 0; padding: 0; }
-.lista-numerada > li { display: grid; grid-template-columns: 4rem minmax(0, 1fr) minmax(0, 1.2fr); gap: 1.5rem; padding: 1.7rem 0; border-top: 1px solid var(--linea); align-items: baseline; }
+.lista-numerada > li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 1.5rem; padding: 1.7rem 0; border-top: 1px solid var(--linea); align-items: baseline; }
 .lista-numerada > li:last-child { border-bottom: 1px solid var(--linea); }
 .lista-numerada .num { font-size: .8rem; color: var(--suave); }
 .lista-numerada h3 { font-size: 1.15rem; font-weight: 700; text-transform: uppercase; letter-spacing: .02em; }
@@ -103,14 +103,14 @@ ul { margin: 0; padding: 0; list-style: none; }
 .nota-etapas { font-size: .92rem; border-left: 2px solid var(--olivo); padding-left: 1rem; }
 .etapa { border-top: 1px solid var(--linea); }
 .etapa:last-child { border-bottom: 1px solid var(--linea); }
-.etapa summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 4rem 1fr auto; gap: 1.5rem; align-items: baseline; padding: 1.6rem 0; }
+.etapa summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1.5rem; align-items: baseline; padding: 1.6rem 0; }
 .etapa summary::-webkit-details-marker { display: none; }
 .etapa summary::after { content: "+"; font-size: 1.6rem; line-height: 1; color: var(--olivo); transition: transform .25s; }
 .etapa[open] summary::after { transform: rotate(45deg); }
 .etapa .num { font-size: .8rem; color: var(--suave); }
 .etapa-titulo { font-size: 1.15rem; font-weight: 700; text-transform: uppercase; letter-spacing: .02em; }
 .etapa summary:hover .etapa-titulo { color: var(--olivo); }
-.etapa-cuerpo { padding: 0 0 1.8rem 5.5rem; max-width: 52rem; color: var(--suave); }
+.etapa-cuerpo { padding: 0 0 1.8rem 0; max-width: 52rem; color: var(--suave); }
 
 /* Centro Médico Avanzado */
 .centro { background: var(--fondo-2); }
@@ -285,3 +285,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 .menu > a { white-space: nowrap; }
 .menu .boton { white-space: nowrap; }
 @media (min-width: 1241px) and (max-width: 1700px) { .menu { gap: 1.1rem; } .menu > a { letter-spacing: .08em; font-size: .68rem; } .menu .boton { padding: .7rem .9rem; letter-spacing: .1em; } .encabezado .contenedor { gap: 1.2rem; } }
+
+/* Sin numeración en servicios ni etapas */
+.num { display: none; }
