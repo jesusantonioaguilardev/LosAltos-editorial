@@ -1,6 +1,16 @@
 /* Los Altos — versión en inglés.
  * LA_EN: texto en español -> texto en inglés. Para corregir una traducción, edita el valor en inglés. */
 window.LA_EN = {
+ "Tratamiento residencial para adicciones y salud mental en Hermosillo | Los Altos": "Residential addiction and mental health treatment in Hermosillo | Los Altos",
+ "Programa residencial intensivo con psiquiatría, psicología y medicina: estabilización, terapia cognitivo-conductual y DBT, trabajo con la familia y plan de egreso. Mesa del Seri, Hermosillo.": "Intensive residential program with psychiatry, psychology and medicine: stabilization, cognitive behavioral therapy and DBT, family work and a discharge plan. Mesa del Seri, Hermosillo.",
+ "Centro Médico Avanzado en Hermosillo: psiquiatría y psicología | Los Altos": "Advanced Medical Center in Hermosillo: psychiatry and psychology | Los Altos",
+ "Tratamientos ambulatorios con más de 12 especialistas: psicología, psiquiatría, nutrición, fisioterapia y neuroestimulación. Calle Gral. José María Yáñez 21, San Benito, Hermosillo.": "Outpatient treatment with more than 12 specialists: psychology, psychiatry, nutrition, physical therapy and neurostimulation. Calle Gral. José María Yáñez 21, San Benito, Hermosillo.",
+ "Estimulación magnética transcraneal (EMT / TMS) en Hermosillo | Los Altos": "Transcranial magnetic stimulation (TMS) in Hermosillo | Los Altos",
+ "Tratamiento ambulatorio y no invasivo de estimulación magnética transcraneal en el Centro Médico Avanzado de Clínica Los Altos, Hermosillo. Valoración previa y folleto descargable.": "Outpatient, non-invasive transcranial magnetic stimulation at the Clínica Los Altos Advanced Medical Center, Hermosillo. Prior assessment and downloadable brochure.",
+ "Tratamiento ambulatorio en el Centro Médico Avanzado": "Outpatient treatment at the Advanced Medical Center",
+ "Conoce el tratamiento residencial": "Learn about residential treatment",
+ "Conoce el Centro Médico Avanzado": "Learn about the Advanced Medical Center",
+ "Más sobre la EMT": "More about TMS",
  "Los Altos | Clínica de salud mental y adicciones en Hermosillo": "Los Altos | Mental health and addiction clinic in Hermosillo",
  "Primera clínica hospitalaria privada de Sonora dedicada a la salud mental y adicciones. Psiquiatría, rehabilitación residencial, neuropsicología y atención 24/7.": "The first private hospital clinic in Sonora dedicated to mental health and addictions. Psychiatry, residential rehabilitation, neuropsychology and 24/7 care.",
  "Los Altos, inicio": "Los Altos, home",

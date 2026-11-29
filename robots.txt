@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jesusantonioaguilardev.github.io/LosAltos-editorial/sitemap.xml

@@ -8,6 +8,22 @@ Sitio de una sola página para Los Altos, Clínica de Salud Mental y Adicciones 
 - `idioma.js`: versión en inglés (selector ES / EN; con `?lang=en` abre en inglés). Las traducciones están al inicio del archivo.
 - `img/` y `pdf/`: fotos y el folleto.
 
+## SEO y vista previa al compartir
+
+`generar-seo.py` llena el bloque `<!-- SEO -->` de `index.html` (canonical, Open Graph, Twitter y datos estructurados de la clínica y del centro médico) y genera:
+
+- Páginas enlazables `residencial/`, `centro-medico/` y `emt/`, copiadas de las secciones de `index.html`.
+- Imágenes de vista previa para WhatsApp y redes (`img/og-*.jpg`, 1200×630).
+- `sitemap.xml` y `robots.txt`.
+
+Después de editar `index.html`, o al pasar a un dominio propio (cambia `SITIO` dentro del script), corre:
+
+```bash
+python generar-seo.py
+```
+
+No edites a mano `residencial/`, `centro-medico/` ni `emt/`: se sobrescriben.
+
 ## Ver en local
 
 ```bash
