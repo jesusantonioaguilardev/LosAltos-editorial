@@ -76,6 +76,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 /* Servicios: lista numerada */
 .servicios { background: var(--fondo-2); }
 .servicios .titular { max-width: 10ch; margin-bottom: clamp(3rem, 6vw, 5rem); }
+.lista-numerada { list-style: none; margin: 0; padding: 0; }
 .lista-numerada > li { display: grid; grid-template-columns: 4rem minmax(0, 1fr) minmax(0, 1.2fr); gap: 1.5rem; padding: 1.7rem 0; border-top: 1px solid var(--linea); align-items: baseline; }
 .lista-numerada > li:last-child { border-bottom: 1px solid var(--linea); }
 .lista-numerada .num { font-size: .8rem; color: var(--suave); }
@@ -253,12 +254,15 @@ ul { margin: 0; padding: 0; list-style: none; }
   .portada .arbol { order: -1; justify-content: flex-start; }
   .portada .arbol img { max-width: 7rem; }
   .titular { overflow-wrap: anywhere; }
-  .lista-numerada > li { grid-template-columns: 2.6rem 1fr; }
-  .lista-numerada p { grid-column: 2; }
-  .lista-numerada > li > div:not(.serv-cabeza) { grid-column: 2; }
+  /* En móvil la lista va a una sola columna, pegada al margen izquierdo */
+  .lista-numerada > li { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+  .lista-numerada .num { display: none; }
+  .lista-numerada p { grid-column: 1; }
+  .lista-numerada > li > div:not(.serv-cabeza) { grid-column: 1; }
   .atendemos .encabezado-seccion, .instalaciones .encabezado-seccion, .contacto .rejilla, .residencial .encabezado-seccion, .centro-grid, .encabezado-folletos, .folletos { grid-template-columns: minmax(0, 1fr); }
   .folleto-card { grid-template-columns: minmax(0, 7rem) minmax(0, 1fr); gap: 1.2rem; padding: 1.2rem; }
-  .etapa summary { grid-template-columns: 2.6rem 1fr auto; gap: 1rem; }
+  .etapa summary { grid-template-columns: minmax(0, 1fr) auto; gap: 1rem; }
+  .etapa .num { display: none; }
   .etapa-cuerpo { padding-left: 0; }
   .columnas { grid-template-columns: 1fr; }
   .tarjetas { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 1rem; }
