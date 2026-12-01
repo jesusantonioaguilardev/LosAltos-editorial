@@ -226,7 +226,10 @@ window.LA_EN = {
  "Abrir en Google Maps": "Open in Google Maps",
  "Redes sociales": "Social media",
  "Escríbenos por WhatsApp": "Message us on WhatsApp",
- "Admisiones Urgentes": "Urgent Admissions"
+ "Admisiones Urgentes": "Urgent Admissions",
+ "Medicina": "Medicine",
+ "Medicina psicosomática y adicciones": "Psychosomatic and addiction medicine",
+ "Cédula profesional 074822": "Professional license 074822"
 };
 
 /* Cambio de idioma: guarda el texto original de cada nodo y lo sustituye por su traducción.
