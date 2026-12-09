@@ -52,6 +52,7 @@
   /* WhatsApp: mensajes ya escritos en el idioma activo */
   var WSP = {
     cita: { num: '526623800030', es: 'Hola, quiero agendar una cita para consulta.', en: 'Hello, I would like to book a consultation.' },
+    tms: { num: '526623800030', es: 'Hola, quiero información sobre la terapia TMS para la depresión.', en: 'Hello, I would like information about TMS therapy for depression.' },
     urgencias: { num: '526621387801', es: 'Hola, necesito información sobre internamiento o una urgencia.', en: 'Hello, I need information about an admission or an emergency.' }
   };
   function enlacesWsp() {
