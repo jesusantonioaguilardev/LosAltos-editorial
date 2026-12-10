@@ -300,7 +300,14 @@ window.LA_EN = {
  "Conoce más sobre la terapia TMS": "Learn more about TMS therapy",
  "Descarga el folleto completo o escríbenos para agendar una valoración y saber si este tratamiento es adecuado para ti.": "Download the full brochure (in Spanish) or message us to book an assessment and find out whether this treatment is right for you.",
  "Agendar valoración": "Book an assessment",
- "Conoce cómo funciona la terapia TMS": "See how TMS therapy works"
+ "Conoce cómo funciona la terapia TMS": "See how TMS therapy works",
+ "La estimulación magnética transcraneal es un tratamiento ambulatorio y no invasivo. Una bobina colocada sobre el cuero cabelludo emite pulsos magnéticos que estimulan la región del cerebro que controla el estado de ánimo.": "Transcranial magnetic stimulation is a non-invasive outpatient treatment. A coil placed on the scalp delivers magnetic pulses that stimulate the area of the brain that controls mood.",
+ "Primera cita:": "First visit:",
+ "Cada sesión:": "Each session:",
+ "Después:": "Afterwards:",
+ "se localiza el punto exacto de estimulación y se ajusta la energía para tu caso.": "we locate the exact stimulation point and adjust the energy for you.",
+ "sentirás un golpeteo ligero en la cabeza. Permaneces despierto y sin anestesia.": "you will feel a light tapping on your head. You stay awake, with no anesthesia.",
+ "puedes volver a tus actividades de inmediato, incluso trabajar y conducir.": "you can return to your activities right away, including work and driving."
 };
 
 /* Cambio de idioma: guarda el texto original de cada nodo y lo sustituye por su traducción.
